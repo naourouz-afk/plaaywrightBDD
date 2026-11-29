@@ -1,0 +1,41 @@
+@apiCompte
+Feature: gestion d'un compte utilisateur via api
+En tant que testeur, je veux valider les opérations CRUD sur un compte utilisateur via api
+
+  Background:
+    Given l'api automation exercice est disponible
+    And un email unique est generees par ce texte
+
+  @create
+  Scenario: creer un nouveau compte utilisateur
+    When je cree un compte avec les donnees generees
+    Then le code de reponse devrait etre 201
+    And le message de reponse devrait contenir "User created!"
+
+  @read
+  Scenario: recuperer les details d'un compte existant
+    Given je cree un compte avec les donnees generees
+    Then le code de reponse devrait etre 201
+    And le message de reponse devrait contenir "User created!"
+    When je recupere les details du compte par email
+    Then le code de reponse devrait etre 200
+    And les details devraient contenir le nom de l'utilisateur
+
+  @update
+  Scenario: mettre à jour les informations du compte
+    When je cree un compte avec les donnees generees
+    Then le code de reponse devrait etre 201
+    And le message de reponse devrait contenir "User created!"
+    When je met à jour les donnees du compte avec "update name"
+    Then le code de reponse devrait etre 200
+    And le message de reponse devrait contenir "User updated!"
+
+  @delete
+  Scenario: supprimer un compte existant
+    When je cree un compte avec les donnees generees
+    Then le code de reponse devrait etre 201
+    And le message de reponse devrait contenir "User created!"
+    When je supprime le compte
+    Then le code de reponse devrait etre 200
+    And le message de reponse devrait contenir "Account deleted!"
+    

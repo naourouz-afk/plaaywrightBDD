@@ -1,0 +1,19 @@
+{
+    "chat.disableAIFeatures": false,
+
+    // Emplacements utilisés par les extensions Cucumber pour relier les étapes
+    // aux fonctions de définition (Ctrl/Clic ou F12).
+    "cucumber.features": [
+        "src/features/**/*.feature"
+    ],
+    "cucumber.glue": [
+        "src/steps/**/*.ts",
+        "src/hooks/hooks.ts"
+    ],
+
+    // Compatibilité avec l'extension Cucumber Auto Complete.
+    "cucumberautocomplete.steps": [
+        "src/steps/**/*.ts"
+    ],
+    "cucumberautocomplete.strictGherkinCompletion": true
+}

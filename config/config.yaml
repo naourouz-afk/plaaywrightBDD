@@ -1,0 +1,6 @@
+payment:
+  cardName: "naourous"
+  cardNumber: "123456"
+  cvc: "123"
+  expiryMounth: "02"
+  expiryYear: "2030"
