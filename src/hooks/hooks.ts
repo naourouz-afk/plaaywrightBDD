@@ -5,7 +5,7 @@ import { ProductsPage } from "../pages/produitPage";
 import { PanierPage } from "../pages/panierPage";
 import *as fs from 'fs';
 
-
+// test github action
 let browser: Browser;
 let context: BrowserContext;
 
