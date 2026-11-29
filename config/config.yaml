@@ -4,3 +4,4 @@ payment:
   cvc: "123"
   expiryMounth: "02"
   expiryYear: "2030"
+  test: "1234"
