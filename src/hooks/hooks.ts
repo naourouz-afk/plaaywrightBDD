@@ -64,5 +64,5 @@ After(async function ({ pickle, result }) {
 
 AfterAll(async function () {
     //fermer le navigateur
-    await browser.close();
+    await browser?.close();
 })
