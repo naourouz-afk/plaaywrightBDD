@@ -13,7 +13,7 @@ setDefaultTimeout(60000);
 
 BeforeAll(async function () {
     //lancer le navigateur 
-    browser = await chromium.launch({ headless: false });
+    browser = await chromium.launch({ headless: true });
     console.log('navigateur lancé');
 })
 
